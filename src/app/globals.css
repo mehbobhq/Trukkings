@@ -1350,3 +1350,21 @@ textarea { min-height: 100px; resize: vertical; }
 .footer .logo span { color: #fff; }
 @media (max-width: 1020px) { .foot-main { grid-template-columns: 1fr; } }
 @media (max-width: 860px) { .foot-cols { grid-template-columns: repeat(2, 1fr); gap: 32px 24px; } }
+/* ==========================================
+   HOMEPAGE FONT REFINEMENT
+   ========================================== */
+ 
+/* Hero heading: Manrope ExtraBold */
+.hero h1 {
+  font-family: "Manrope Variable", "Manrope", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+ 
+/* Three homepage labels: Inter Medium */
+.hero .chips li {
+  font-family: var(--body);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+ 
